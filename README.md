@@ -2,6 +2,8 @@
 
 This repository shares practical fundraising ideas and planning resources for nonprofit organizations.
 
+https://simplygiv.com/
+
 ## Fundraising Ideas
 
 ### Community Fundraising
@@ -39,6 +41,6 @@ This repository shares practical fundraising ideas and planning resources for no
 
 Nonprofits looking to manage digital donations and fundraising campaigns can explore SimplyGiv.
 
-https://simplygiv.com/
+https://simplygiv.com/nonprofits-fundraising/
 
 This repository is an educational resource for nonprofit fundraising teams.
